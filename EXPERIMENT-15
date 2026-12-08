@@ -1,0 +1,18 @@
+#include <stdio.h>
+int main()
+{
+    int num, first, second, third, result;
+
+    printf("Enter a number: ");
+    scanf("%d", &num);
+
+    first = num / 100;
+    second = (num / 10) % 10;
+    third = num % 10;
+
+    result = (third * 100) + (second * 10) + first;
+
+    printf("After swapping = %d\n", result);
+
+    return 0;
+}
