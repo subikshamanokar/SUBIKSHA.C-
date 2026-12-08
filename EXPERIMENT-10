@@ -1,0 +1,35 @@
+#include <stdio.h>
+
+int main()
+{
+    int amount;
+    int n500, n200, n100, n50, n10;
+    int remaining;
+
+    printf("Enter amount: ");
+    scanf("%d", &amount);
+
+    n500 = amount / 500;
+    remaining = amount % 500;
+
+    n200 = remaining / 200;
+    remaining = remaining % 200;
+
+    n100 = remaining / 100;
+    remaining = remaining % 100;
+
+    n50 = remaining / 50;
+    remaining = remaining % 50;
+
+    n10 = remaining / 10;
+    remaining = remaining % 10;
+
+    printf("\n500 Notes = %d", n500);
+    printf("\n200 Notes = %d", n200);
+    printf("\n100 Notes = %d", n100);
+    printf("\n50 Notes  = %d", n50);
+    printf("\n10 Notes  = %d", n10);
+    printf("\nRemaining = %d\n", remaining);
+
+    return 0;
+}
