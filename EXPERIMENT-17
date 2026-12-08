@@ -1,0 +1,20 @@
+#include <stdio.h>
+int main()
+{
+    int distance, km, metres, cm;
+
+    printf("Enter distance in cm: ");
+    scanf("%d", &distance);
+
+    km = distance / 100000;
+    distance = distance % 100000;
+
+    metres = distance / 100;
+    cm = distance % 100;
+
+    printf("\nKilometres = %d", km);
+    printf("\nMetres     = %d", metres);
+    printf("\nCentimetres = %d\n", cm);
+
+    return 0;
+}
