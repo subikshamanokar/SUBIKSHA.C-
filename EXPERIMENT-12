@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main()
+{
+    int num, first, second, third, reverse;
+
+    printf("Enter a number: ");
+    scanf("%d", &num);
+
+    first = num / 100;
+    second = (num % 100) / 10;
+    third = num % 10;
+
+    reverse = (third * 100) + (second * 10) + first;
+
+    printf("Reversed number = %d\n", reverse);
+
+    return 0;
+}
