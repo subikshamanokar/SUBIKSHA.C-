@@ -1,0 +1,22 @@
+#include <stdio.h>
+int main()
+{
+    int num, hundreds, tens, units;
+    int sum;
+
+    printf("Enter number: ");
+    scanf("%d", &num);
+
+    hundreds = (num / 100) * 100;
+    tens = ((num / 10) % 10) * 10;
+    units = num % 10;
+
+    sum = hundreds + tens + units;
+
+    printf("\nHundreds place value = %d", hundreds);
+    printf("\nTens place value     = %d", tens);
+    printf("\nUnits place value    = %d", units);
+    printf("\nSum of place values  = %d\n", sum);
+
+    return 0;
+}
