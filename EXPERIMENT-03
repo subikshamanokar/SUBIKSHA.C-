@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+int main()
+{
+    float price1, price2, price3;
+    int qty1, qty2, qty3;
+    float total;
+
+    printf("Enter Product 1 price and quantity: ");
+    scanf("%f %d", &price1, &qty1);
+
+    printf("Enter Product 2 price and quantity: ");
+    scanf("%f %d", &price2, &qty2);
+
+    printf("Enter Product 3 price and quantity: ");
+    scanf("%f %d", &price3, &qty3);
+
+    total = (price1 * qty1) +
+            (price2 * qty2) +
+            (price3 * qty3);
+
+    printf("\nTotal Bill Amount = Rs. %.2f\n", total);
+
+    return 0;
+}
