@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int main()
+{
+    int chocolates, students;
+    int each, remaining;
+
+    printf("Total chocolates: ");
+    scanf("%d", &chocolates);
+
+    printf("Number of students: ");
+    scanf("%d", &students);
+
+    each = chocolates / students;
+    remaining = chocolates % students;
+
+    printf("\nEach student gets = %d", each);
+    printf("\nRemaining chocolates = %d\n", remaining);
+
+    return 0;
+}
